@@ -20,3 +20,6 @@ En bool kan kun være true eller false. Selvom den kunne nøjes med at fylde en 
 
 #### Byte
 Byte bliver brugt til at opbevarre mindre numre for hukommelse har en betydning. Den fylder kun 1 byte (8 bit), og kan derfor kun indeholder integers imellem 0 og 255.
+
+### Variabler
+TBC.
