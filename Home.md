@@ -1,1 +1,8 @@
-Welcome to the h1-summary wiki!
+### Fag
+* grundlæggende programmering
+* [database]()
+* objektorienteret programmering (OOP)
+* databaseprogrammering
+* computerteknologi
+* clientside-programmering
+* studieteknik
