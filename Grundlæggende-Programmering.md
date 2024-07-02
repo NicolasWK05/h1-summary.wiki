@@ -1,6 +1,5 @@
 ## Oversigt
-* Typer
-* Variabler
+* Data typer
 * Collections
 * Loops
 
