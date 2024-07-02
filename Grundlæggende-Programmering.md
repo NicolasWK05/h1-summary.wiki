@@ -1,8 +1,8 @@
 ## Oversigt
-* typer
-* variabler
-* objecter
-* arrays
+* Typer
+* Variabler
+* Collections
+* Loops
 
 ## Emner
 ### Data type
