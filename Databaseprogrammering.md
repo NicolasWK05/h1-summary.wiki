@@ -44,3 +44,4 @@ SELECT column1, column2, ...
 FROM table_name
 WHERE condition;
 ```
+Den bliver opdateret hver gang den bliver queried, for at holde dataen up to date. Den er også ofte kombineret med joins hvis man ofte skal hente data fra flere tabeller i en enkelt query.
