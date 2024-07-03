@@ -16,3 +16,11 @@ En tabel skal også have en primary key.
 
 ### Primary keys og foreign keys
 En primary key er en unik nøgle som hver eneste record skal have. Den er normalt sat til et ID, men kan blive sat til hvad end du har brug for. 
+
+### Insert, Select, Update, Delete
+Her lærte vi om basic CRUD (Create, Read, Update, Delete).  
+
+**Insert:** Insert bliver brugt til at indsætte en ny record i en tabel  
+**Select:** Select bliver brugt til at hente en eksisterende record fra en tabel  
+**Update:** Update bliver brugt til at ændre på en eksisterende record i en tabel  
+**Delete:** Delete bliver brugt til at fjerne en eksisterende record fra en tabel  
