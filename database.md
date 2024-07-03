@@ -37,3 +37,10 @@ Der er 4 forskellige former for joins:
 * **Full Outer Join:** Alle der matcher bliver valgt
 
 #### Views
+Et view er en virtuel tabel som kan blive queried som en normal tabel.
+```sql
+CREATE VIEW view_name AS
+SELECT column1, column2, ...
+FROM table_name
+WHERE condition;
+```
