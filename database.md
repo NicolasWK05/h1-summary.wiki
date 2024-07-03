@@ -11,3 +11,8 @@ Vi gennemgik hurtigt hvordan man installere en MSSQL server på en Windows 10 ma
 
 ### Tabeller
 En tabel skal bruge et navn, og så skal den bruge nogle fields. Et field består af 3 elementer. Først et navn, så en data type, og derefter en constraint. Vores constraint bliver normalt brugt til validering af vores data, som fx ville du gerne sikre dig at et password er 6 tegn eller mere (Fx. ved at bruge ``check (len(COL_NAME) >= 6)``).
+
+En tabel skal også have en primary key.
+
+### Primary keys og foreign keys
+En primary key er en unik nøgle som hver eneste record skal have. Den er normalt sat til et ID, men kan blive sat til hvad end du har brug for. 
