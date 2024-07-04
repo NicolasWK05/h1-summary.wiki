@@ -31,6 +31,16 @@ Et map (ofte kaldet hash map eller key map) er collection der i stedet for et in
 #### Dictionary
 En dictionary er det samme for et map som List er for Array. En dictionary har dynamisk størrelse og nogen "nice to have" metoder bygget ind.
 
+### If/Else og Switch Case
+#### If
+If statements er noget af det mest basic programmering. De har 2 komponenter, en condition og en body. Dens body er it stykke kode som den kører hvis dens condition er sand (true).
+
+#### Else
+Et else statement har kun et komponent. Den skal bruge en body (code block), som den kører. Den kræver et gyldigt if statement før else statementet, og kører kun hvis if statementet ikke kører (condition er false)
+
+#### Switch Case
+En swtich case er 
+
 ### Loops
 #### While loop + Do while loop
 Et while loop er et simpelt loop som kun tager en "condition". Den condition skal enten return true eller false. Hvis din condition er false når du kommer til loopet, så kører loopet bare ikke, og hvis den ændre sig til false midt i loopet, så færdiggøre den den iteration af loopet før den stopper.
